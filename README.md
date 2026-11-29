@@ -15,7 +15,7 @@ Die Plugin-Einstiegspunkte folgen dem offiziellen C++-Template
 1. Kopiere `x64/ChassisType.dll` für 64-Bit-Rainmeter oder `x86/ChassisType.dll`
    für 32-Bit-Rainmeter in `%APPDATA%\Rainmeter\Plugins`. Bei einer portablen
    Installation verwende den Plugins-Ordner unter dem Rainmeter-Einstellungspfad.
-2. Für den Beispielskin lege einen Ordner `ChassisType` unter deinen Rainmeter-Skins
+2. Für den Beispielskin lege einen Ordner `RainChassis` unter deinen Rainmeter-Skins
    an und kopiere `ChassisType.ini` hinein. Aktualisiere Rainmeter und lade den Skin.
 
 ## Verwendung
@@ -29,7 +29,7 @@ UpdateDivider=-1
 
 `[MeasureChassis:0]` liefert die Nummer als Ganzzahl. Ein String-Meter mit
 `MeasureName=MeasureChassis` erhält die Bezeichnung als `%1`. Der Beispielskin
-zeigt beides in derselben Zeile.
+zeigt `This PC is a ` auf blauem Hintergrund und die Bezeichnung auf rotem Hintergrund.
 
 Der erste Gehäuseeintrag (SMBIOS Type 3) wird einmal pro Measure beim Laden
 über die Windows-Firmware-API gelesen. Die Zahl stammt aus demselben

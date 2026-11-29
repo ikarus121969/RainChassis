@@ -25,14 +25,14 @@ constexpr const wchar_t* English[] = {
 };
 
 constexpr const wchar_t* German[] = {
-    L"Nicht verf�gbar", L"Andere Bauform", L"Unbekannt", L"Desktop", L"Flacher Desktop",
-    L"Pizza-Box-Geh�use", L"Mini-Tower", L"Tower", L"Tragbarer PC", L"Laptop", L"Notebook",
-    L"Handger�t", L"Dockingstation", L"All-in-One", L"Subnotebook",
-    L"Platzsparendes Geh�use", L"Lunchbox-Geh�use", L"Server-Hauptgeh�use",
-    L"Erweiterungsgeh�use", L"Untergeh�use", L"Bus-Erweiterungsgeh�use",
-    L"Peripheriegeh�use", L"RAID-Geh�use", L"Rack-Geh�use", L"PC mit versiegeltem Geh�use",
-    L"Geh�use f�r mehrere Systeme", L"CompactPCI", L"AdvancedTCA", L"Blade-Server",
-    L"Blade-Geh�use", L"Tablet", L"Convertible", L"Ger�t mit abnehmbarer Tastatur",
+    L"Nicht verfügbar", L"Andere Bauform", L"Unbekannt", L"Desktop", L"Flacher Desktop",
+    L"Pizza-Box-Gehäuse", L"Mini-Tower", L"Tower", L"Tragbarer PC", L"Laptop", L"Notebook",
+    L"Handgerät", L"Dockingstation", L"All-in-One", L"Subnotebook",
+    L"Platzsparendes Gehäuse", L"Lunchbox-Gehäuse", L"Server-Hauptgehäuse",
+    L"Erweiterungsgehäuse", L"Untergehäuse", L"Bus-Erweiterungsgehäuse",
+    L"Peripheriegehäuse", L"RAID-Gehäuse", L"Rack-Gehäuse", L"PC mit versiegeltem Gehäuse",
+    L"Gehäuse für mehrere Systeme", L"CompactPCI", L"AdvancedTCA", L"Blade-Server",
+    L"Blade-Gehäuse", L"Tablet", L"Convertible", L"Gerät mit abnehmbarer Tastatur",
     L"IoT-Gateway", L"Embedded-PC", L"Mini-PC", L"Stick-PC"
 };
 static_assert(_countof(English) == 37 && _countof(German) == 37);
